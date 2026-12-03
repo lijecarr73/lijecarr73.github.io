@@ -7,7 +7,11 @@ body {
     display: flex;
     font-family: 'verdana';
     height: 100%;
-    background: linear-gradient(to bottom, #000044, #004444, #004400);
+    /* background: linear-gradient(to bottom, #000044, #004444, #004400); */
+    background-image: url("../videos/el sussy.gif");
+    background-size: auto;
+    background-repeat: repeat;
+    background-
     scrollable: false;
 }
 
